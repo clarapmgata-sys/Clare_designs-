@@ -1,0 +1,563 @@
+.round-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.top-bar {
+    width: 100%;
+    box-sizing: border-box;
+    background: black;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Remove the browser's default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+.social-icons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.social-icons a {
+    color: white;      /* Change to black if your footer is white */
+    font-size: 28px;
+    margin: 0 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d2b48c;    /* Light brown */
+    transform: scale(1.2);
+}
+
+/* TOP BAR */
+header {
+    width: 100%;
+    background: #000;
+    color: white;
+    padding: 15px;
+}
+
+/* MAIN CONTENT */
+main {
+    flex: 1;              /* pushes footer down */
+    padding: 20px;
+}
+
+/* BOTTOM BAR */
+footer {
+    width: 100%;
+    background: #000;
+    color: white;
+    padding: 15px;
+    margin-top: auto;
+}
+
+/* Make the page fill the screen */
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+}
+
+header,
+footer {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    width: 100%;
+    background-color: #8B6B4A; /* Change to your preferred color */
+    color: white;
+    padding: 15px 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Main content */
+main {
+    min-height: calc(100vh - 140px);
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    background-color: #8B6B4A;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.image-container {
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+
+body {
+    margin: 0;
+    height: 100vh;
+    position: relative;
+}
+
+.background-container {
+    width: 90%; /* Or whatever width you prefer */
+    max-width: 600px; /* Optional: limit the width */
+    text-align: center;
+    padding: 20px;
+}
+
+body {
+    margin: 0;
+    position: relative;
+}
+
+footer {
+    margin-top: auto;
+}
+
+body.about-page  {
+    margin: 0;
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body.order-page {
+    margin: 0;
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body.contact-page{
+    margin: 0;
+    height: 100vh; /* Full viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.background-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    z-index: 0;
+}
+
+.background-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('clare-designs-dp.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+    animation: subtleZoom 1s ease-in-out;
+}
+
+
+
+.fade-zoom {
+    animation: subtleZoom 1s ease-in-out;
+    animation-fill-mode: both;
+}
+
+.image-container img {
+    animation: subtleZoom 1s ease-in-out;
+}
+
+
+@keyframes subtleZoom {
+    from {
+        transform: scale(0.9);
+        opacity: 0.7;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.fade-zoom {
+    animation: subtleZoom 1s ease-in-out;
+    animation-fill-mode: both;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+   
+  margin: 0;
+  overflow-x: hidden;
+
+background:#fff;
+color:#333;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+}
+header{
+background:#d2b48c;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+
+header h1{
+color:white;
+}
+
+nav a{
+  nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white; /* navbar background */
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;      /* removes bullets */
+  margin: 0;
+  padding: 0;
+  display: flex;         /* makes items go horizontal */
+  gap: 25px;             /* space between items */
+}
+
+nav ul li a {
+  text-decoration: none; /* removes underline */
+  color: black;          /* makes text black */
+  font-weight: bold;
+}
+text-decoration:none;
+color:white;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:black;
+}
+
+.hero{
+height:90vh;
+background:url("../images/hero1.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+animation:slide 18s infinite;
+}
+
+@keyframes slide{
+
+0%{
+background:url("../images/hero1.jpg");
+background-size:cover;
+}
+
+33%{
+background:url("../images/hero2.jpg");
+background-size:cover;
+}
+
+66%{
+background:url("../images/hero3.jpg");
+background-size:cover;
+}
+
+100%{
+background:url("../images/hero1.jpg");
+background-size:cover;
+}
+
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+padding:40px;
+border-radius:10px;
+text-align:center;
+color:white;
+}
+
+.overlay h2{
+font-size:50px;
+}
+
+.overlay p{
+margin-top:20px;
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#d2b48c;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+section{
+padding:50px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+.big-text {
+    font-size: 24px;
+}
+.bottom-image {
+    text-align: center;
+    margin-top: 40px;
+    width: 700px;   /* Change the size if needed */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Optional: rounded corners */
+}
+
+
+button{
+background:#d2b48c;
+color:white;
+border:none;
+padding:15px;
+cursor:pointer;
+width:100%;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background: #8B6B4A; /* Change to your preferred color */
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer{
+background:#d2b48c;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+header,
+footer {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* =========================
+   FIX TOP BAR (HEADER)
+   ========================= */
+
+header {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* make sure nav doesn't shrink header */
+nav {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* =========================
+   FIX BOTTOM BAR (FOOTER)
+   ========================= */
+
+footer {
+    width: 100% !important;
+    display: block;
+    margin-top: auto;
+    text-align: center;
+}
+
+/* ensure body layout supports footer bottom placement */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* THIS is the key part */
+main {
+    flex: 1;
+    padding: 20px;
+}
